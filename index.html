@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vozes da Natureza</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #fff8f0;
+      color: #3b2f2f;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .conteudo-principal {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .coluna-lateral {
+      flex: 0 0 220px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .coluna-lateral img {
+      width: 100%;
+      max-width: 220px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .coluna-lateral img:hover {
+      transform: scale(1.05);
+    }
+
+    .coluna-central {
+      flex: 1 1 350px;
+      max-width: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .coluna-central img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      font-weight: normal;
+    }
+
+    .apresentacao {
+      text-align: justify;
+      font-size: 1.1em;
+      line-height: 1.8;
+      margin-top: 10px;
+      max-width: 350px;
+    }
+
+    @media (max-width: 992px) {
+      .conteudo-principal {
+        flex-direction: column;
+        align-items: center;
+      }
+      .coluna-lateral,
+      .coluna-central {
+        max-width: 100%;
+        flex: none;
+      }
+      .apresentacao {
+        max-width: 100%;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="conteudo-principal">
+
+      <!-- Coluna esquerda com imagens -->
+      <div class="coluna-lateral">
+        <img src="borboleta.jpeg" alt="Borboleta" />
+        <img src="beijaflor.jpeg" alt="Beija-flor" />
+        <img src="incendio.jpeg" alt="Incêndio na floresta" />
+        <img src="pergaminho2.jpeg" alt="Pergaminho" />
+      </div>
+
+      <!-- Coluna central: imagem + texto -->
+      <div class="coluna-central">
+        <img src="pombo2.jpeg" alt="Imagem central - Pombo Mensageiro" />
+        <h1>Sobre a autora</h1>
+        <div class="apresentacao">
+          Quando não conseguia dizer o que sentia, a autora escrevia. As palavras que não dizia na fala, surgiam no   silêncio. Então decidiu que ia falar através da escrita.<br />
+          Entre seus escritos, deixa um presente: um Manual de Cartas Literárias — feito com afeto e intenção, pronto para ser usado em momentos de escuta, criação e ensino.<br />
+          Que cada carta escrita a partir dele seja um gesto de encontro, mesmo à distância.
+        </div>
+      </div>
+
+      <!-- Coluna direita com imagens -->
+      <div class="coluna-lateral">
+        <img src="capaconvites.jpeg" alt="Convite Literário" />
+        <img src="66anosdesolidao.jpeg" alt="66 Anos de Solidão" />
+        <img src="pontinhosdefelicidade.jpeg" alt="Pontinhos de Felicidade" />
+      </div>
+    </body>
+   </div> <!-- fim da div apresentacao -->
+
+      <nav>
+        <a href="capamanual.html">Abrir Manual</a>
+      </nav>
+
+    </div> <!-- fim da div imagem-central -->
+  </div> <!-- fim da div conteudo-central -->
+  <footer>
+    <p>© 2025 Vozes da Natureza - todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
+</html>
